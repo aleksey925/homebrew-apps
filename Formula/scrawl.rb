@@ -5,21 +5,21 @@
 class Scrawl < Formula
   desc "Markdown notes in any browser, from a folder or a git repository"
   homepage "https://github.com/aleksey925/scrawl"
-  version "0.8.0"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aleksey925/scrawl/releases/download/v0.8.0/scrawl_0.8.0_darwin_amd64.tar.gz"
-      sha256 "c8334801de856d7d8e6d70e129b4df5572ea7a23e029c12ccaf840188f102965"
+      url "https://github.com/aleksey925/scrawl/releases/download/v0.9.0/scrawl_0.9.0_darwin_amd64.tar.gz"
+      sha256 "d1c9a344ca50fc7955263505c456e7e687267fc6532dff1f272fb767f9e54f5f"
 
       def install
         bin.install "scrawl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aleksey925/scrawl/releases/download/v0.8.0/scrawl_0.8.0_darwin_arm64.tar.gz"
-      sha256 "f71f6dd354e84d540e018f6f8187407040c81664265aaa9290f4ff2fd71d1a7a"
+      url "https://github.com/aleksey925/scrawl/releases/download/v0.9.0/scrawl_0.9.0_darwin_arm64.tar.gz"
+      sha256 "99aab4ef72930bab3e7eafcb5a87ca899dc9c188947dccbbcf71971a4a1d302b"
 
       def install
         bin.install "scrawl"
@@ -29,15 +29,15 @@ class Scrawl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aleksey925/scrawl/releases/download/v0.8.0/scrawl_0.8.0_linux_amd64.tar.gz"
-      sha256 "70771d98743a885473fd612def1778ec8dc446cd0f99307207f58f29fc393427"
+      url "https://github.com/aleksey925/scrawl/releases/download/v0.9.0/scrawl_0.9.0_linux_amd64.tar.gz"
+      sha256 "e155e7e6ff07b80b0e9a259b67c527effde0557ac661376d50e935c0def1939c"
       def install
         bin.install "scrawl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aleksey925/scrawl/releases/download/v0.8.0/scrawl_0.8.0_linux_arm64.tar.gz"
-      sha256 "82a36b1cf20931308cb6e6ecb9e4ab21b74199297a274d91541ac340807402a3"
+      url "https://github.com/aleksey925/scrawl/releases/download/v0.9.0/scrawl_0.9.0_linux_arm64.tar.gz"
+      sha256 "58e8e7c994bc22afbace75d287f4490e6a5d534b0ddbc8c597d6ad9f99cecc04"
       def install
         bin.install "scrawl"
       end
